@@ -7,7 +7,7 @@ import Foundation
 import ServiceManagement
 
 enum MenuBarItem: String, CaseIterable, Codable, Identifiable {
-    case cpu, memory, network, temperature, disk, fan
+    case cpu, memory, network, temperature, disk, fan, power
 
     var id: String { rawValue }
 
@@ -19,6 +19,7 @@ enum MenuBarItem: String, CaseIterable, Codable, Identifiable {
         case .temperature: return L10n.text("CPU 温度")
         case .disk: return L10n.text("磁盘占用")
         case .fan: return L10n.text("风扇转速")
+        case .power: return L10n.text("整机功耗")
         }
     }
 
@@ -30,10 +31,12 @@ enum MenuBarItem: String, CaseIterable, Codable, Identifiable {
         case .temperature: return "thermometer"
         case .disk: return "internaldrive"
         case .fan: return "fanblades"
+        case .power: return "bolt.fill"
         }
     }
 
     var needsSensors: Bool { self == .temperature || self == .fan }
+    var needsPower: Bool { self == .power }
 }
 
 struct MenuBarEntry: Codable, Identifiable, Equatable {
@@ -101,6 +104,7 @@ final class AppSettings: ObservableObject {
         .init(item: .network, enabled: true),
         .init(item: .temperature, enabled: false),
         .init(item: .fan, enabled: false),
+        .init(item: .power, enabled: false),
     ]
 
     init(defaults: UserDefaults = .standard) {

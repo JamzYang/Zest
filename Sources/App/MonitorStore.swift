@@ -21,6 +21,7 @@ final class MonitorStore: ObservableObject {
     private(set) var diskReadHistory = RingBuffer<Double>(capacity: historyLength)
     private(set) var diskWriteHistory = RingBuffer<Double>(capacity: historyLength)
     private(set) var temperatureHistory = RingBuffer<Double>(capacity: historyLength)
+    private(set) var powerHistory = RingBuffer<Double>(capacity: historyLength)
 
     var isPanelVisible = false {
         didSet { if isPanelVisible && !oldValue { objectWillChange.send() } }
@@ -41,6 +42,7 @@ final class MonitorStore: ObservableObject {
             diskWriteHistory.append(d.writeRate)
         }
         if let t = s.sensors?.cpuTemperature { temperatureHistory.append(t) }
+        if let p = s.power?.systemWatts { powerHistory.append(p) }
         if isPanelVisible { objectWillChange.send() }
     }
 
@@ -48,6 +50,6 @@ final class MonitorStore: ObservableObject {
         cpuHistory.removeAll(); memoryHistory.removeAll()
         downloadHistory.removeAll(); uploadHistory.removeAll()
         diskReadHistory.removeAll(); diskWriteHistory.removeAll()
-        temperatureHistory.removeAll()
+        temperatureHistory.removeAll(); powerHistory.removeAll()
     }
 }

@@ -50,6 +50,27 @@ enum Fmt {
 
     static func rpm(_ value: Double) -> String { "\(Int(value.rounded())) RPM" }
 
+    /// 紧凑瓦数：18.9W、124W。适合菜单栏。
+    static func compactWatts(_ value: Double) -> String {
+        guard value.isFinite, value >= 0 else { return "--" }
+        return value >= 100 ? "\(Int(value.rounded()))W" : String(format: "%.1fW", value)
+    }
+
+    /// 完整瓦数：18.9 W、124 W。适合面板。
+    static func watts(_ value: Double) -> String {
+        guard value.isFinite, value >= 0 else { return "--" }
+        return value >= 100 ? "\(Int(value.rounded())) W" : String(format: "%.1f W", value)
+    }
+
+    /// 带符号瓦数：+42.5 W / -14.2 W / 0.0 W。适合电池充放电。
+    static func signedWatts(_ value: Double) -> String {
+        guard value.isFinite else { return "--" }
+        if abs(value) < 0.05 { return "0.0 W" }
+        let sign = value > 0 ? "+" : "-"
+        let mag = abs(value)
+        return mag >= 100 ? "\(sign)\(Int(mag.rounded())) W" : String(format: "%@%.1f W", sign, mag)
+    }
+
     static func duration(_ seconds: TimeInterval) -> String {
         let s = Int(seconds)
         let days = s / 86_400, hours = (s % 86_400) / 3600, minutes = (s % 3600) / 60

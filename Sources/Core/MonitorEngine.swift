@@ -13,12 +13,14 @@ struct Snapshot {
     var network: NetworkReading?
     var disk: DiskReading?
     var sensors: SensorReading?
+    var power: PowerReading? = nil
     var selfUsage: SelfUsage?
     var thermalState: ProcessInfo.ThermalState
 }
 
 struct SampleOptions: Equatable {
     var sensors = true
+    var power = true
 }
 
 final class MonitorEngine {
@@ -30,6 +32,7 @@ final class MonitorEngine {
     private lazy var network = NetworkSampler()
     private lazy var disk = DiskSampler()
     private lazy var sensors = SMCSensors()
+    private lazy var power = PowerSampler()
     private lazy var selfUsage = SelfUsageSampler()
 
     private(set) var interval: TimeInterval = 1
@@ -39,6 +42,12 @@ final class MonitorEngine {
     private let sensorInterval: UInt64 = 1_900_000_000
     private var lastSensors: SensorReading?
     private var lastSensorTime: UInt64 = 0
+
+    /// 功率采样与传感器同为 2 秒节流（首帧拿到 IOReport 基线后尽快补采一次分项）。
+    private let powerInterval: UInt64 = 1_900_000_000
+    private let powerWarmupInterval: UInt64 = 900_000_000
+    private var lastPower: PowerReading?
+    private var lastPowerTime: UInt64 = 0
 
     /// 在主线程回调。
     var onSnapshot: ((Snapshot) -> Void)?
@@ -62,11 +71,21 @@ final class MonitorEngine {
         queue.async { [self] in
             timer?.cancel()
             timer = nil
+            power.reset()
+            lastPower = nil
+            lastPowerTime = 0
         }
     }
 
     func setOptions(_ options: SampleOptions) {
-        queue.async { self.options = options }
+        queue.async { [self] in
+            if options.power && !self.options.power {
+                power.reset()
+                lastPower = nil
+                lastPowerTime = 0
+            }
+            self.options = options
+        }
     }
 
     func setChildProcesses(_ pids: [pid_t]) {
@@ -91,12 +110,28 @@ final class MonitorEngine {
         } else {
             lastSensors = nil
         }
+
+        var powerReading: PowerReading?
+        if options.power {
+            let minGap = (lastPower?.hasBreakdown == false) ? powerWarmupInterval : powerInterval
+            if lastPower == nil || now &- lastPowerTime >= minGap {
+                // 面板打开且刚采过全部传感器时直接复用 systemPower；仅菜单栏开 PWR 时只读单个 PSTR 键（~0.2ms）。
+                let smcPower = sensorReading?.systemPower ?? sensors.sampleSystemPower()
+                lastPower = power.sample(smcSystemPower: smcPower)
+                lastPowerTime = now
+            }
+            powerReading = lastPower
+        } else {
+            lastPower = nil
+        }
+
         let snapshot = Snapshot(
             cpu: cpu.sample(),
             memory: memory.sample(),
             network: network.sample(),
             disk: disk.sample(),
             sensors: sensorReading,
+            power: powerReading,
             selfUsage: selfUsage.sample(),
             thermalState: ProcessInfo.processInfo.thermalState)
         let queuedAt = DispatchTime.now().uptimeNanoseconds

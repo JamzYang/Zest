@@ -66,6 +66,23 @@ final class SamplerSmokeTests: XCTestCase {
         r.fans.forEach { XCTAssertGreaterThanOrEqual($0.rpm, 0) }
     }
 
+    func testPowerSamplerLiveReadings() throws {
+        let smc = SMCSensors()
+        let power = PowerSampler()
+        _ = power.sample(smcSystemPower: smc.sample().systemPower)
+        Thread.sleep(forTimeInterval: 0.3)
+        let r = power.sample(smcSystemPower: smc.sample().systemPower)
+        XCTAssertEqual(r.availability, .available)
+        let sys = try XCTUnwrap(r.systemWatts, "应能读取整机实时功耗")
+        XCTAssertTrue(PowerMath.isPlausibleWatts(sys) && sys > 0)
+        #if arch(arm64)
+        let cpu = try XCTUnwrap(r.cpuWatts, "Apple Silicon 应能读取 CPU 功耗")
+        let gpu = try XCTUnwrap(r.gpuWatts, "Apple Silicon 应能读取 GPU 功耗")
+        XCTAssertTrue(PowerMath.isPlausibleWatts(cpu))
+        XCTAssertTrue(PowerMath.isPlausibleWatts(gpu))
+        #endif
+    }
+
     /// 一次完整采样的耗时预算（不含首次 SMC 枚举）。
     func testSamplingCostIsSmall() {
         let cpu = CPUSampler(), mem = MemorySampler(), net = NetworkSampler(), disk = DiskSampler(), smc = SMCSensors()

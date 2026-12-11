@@ -202,12 +202,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             }
     }
 
-    /// 只有菜单栏显示温度/风扇或面板打开时才读取 SMC。
+    /// 只有菜单栏显示对应项或概览面板打开时才读取 SMC / 功率。
     private func updateSampleOptions() {
         let overviewVisible = store.isPanelVisible &&
             (UserDefaults.standard.string(forKey: "panelTab") ?? "overview") == "overview"
         let needsSensors = overviewVisible || settings.enabledItems.contains { $0.needsSensors }
-        engine.setOptions(SampleOptions(sensors: needsSensors))
+        let needsPower = overviewVisible || settings.enabledItems.contains { $0.needsPower }
+        engine.setOptions(SampleOptions(sensors: needsSensors, power: needsPower))
     }
 
     @objc private func screensDidSleep() {

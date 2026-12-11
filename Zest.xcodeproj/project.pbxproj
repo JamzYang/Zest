@@ -45,6 +45,7 @@
 		A3BCAA52B55F77470DEA489B /* NetworkWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E3D82707E62D88E189E3F0 /* NetworkWindowController.swift */; };
 		ACCBCB89FBABB2C917E8155B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E4C1DD539E6F599D227D9F5 /* SettingsView.swift */; };
 		AFA891B9E30E072478ED2D96 /* SMCSensors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85E7165940448D89AE9909CE /* SMCSensors.swift */; };
+		C1A2B3D4E5F60718293A4B5C /* PowerSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E3F4A5B6C718293A4B5C6D /* PowerSampler.swift */; };
 		AFDDD31ED17CAF331B60F11D /* MemorySampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40BD6A8A1AE95306483BD34 /* MemorySampler.swift */; };
 		B1362DFA0BA4F2D378A22D40 /* SnapshotExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9365538C762B72952725DC0 /* SnapshotExporter.swift */; };
 		B4CD6C1E568962392D2966CD /* NetworkAppsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1EAFFC0784D6BE841BBEEF /* NetworkAppsPage.swift */; };
@@ -126,6 +127,7 @@
 		80A5A39475ECBCCD6D164F81 /* NetworkConnectionsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkConnectionsPage.swift; sourceTree = "<group>"; };
 		85BD5800EDD1870B405D7491 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
 		85E7165940448D89AE9909CE /* SMCSensors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMCSensors.swift; sourceTree = "<group>"; };
+		D2E3F4A5B6C718293A4B5C6D /* PowerSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerSampler.swift; sourceTree = "<group>"; };
 		8A47F1EB2A4C8326C8D8E234 /* Sysctl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sysctl.swift; sourceTree = "<group>"; };
 		9944E4BB1E3C6A8AE6871404 /* PanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelView.swift; sourceTree = "<group>"; };
 		AA8AA3E4358C35D270B95FD4 /* MonitorStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorStore.swift; sourceTree = "<group>"; };
@@ -313,6 +315,7 @@
 				4343C5530080175F087CD01C /* ProcessSampler.swift */,
 				449D43B1CC893EFC231D8D2A /* RingBuffer.swift */,
 				85E7165940448D89AE9909CE /* SMCSensors.swift */,
+				D2E3F4A5B6C718293A4B5C6D /* PowerSampler.swift */,
 				8A47F1EB2A4C8326C8D8E234 /* Sysctl.swift */,
 				BB93A2C466B75284AC731B1B /* SystemInfo.swift */,
 			);
@@ -496,6 +499,7 @@
 				BB985E97A4ED56216B59A996 /* RingBuffer.swift in Sources */,
 				476422FFB86DA72866CC474A /* SMCBridge.c in Sources */,
 				AFA891B9E30E072478ED2D96 /* SMCSensors.swift in Sources */,
+				C1A2B3D4E5F60718293A4B5C /* PowerSampler.swift in Sources */,
 				ACCBCB89FBABB2C917E8155B /* SettingsView.swift in Sources */,
 				10F892A919B1D0E02643213D /* SettingsWindowController.swift in Sources */,
 				B1362DFA0BA4F2D378A22D40 /* SnapshotExporter.swift in Sources */,

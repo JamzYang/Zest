@@ -17,6 +17,8 @@ enum Palette {
     static let disk = Color(red: 0.55, green: 0.50, blue: 1.00)
     static let fan = Color(red: 0.45, green: 0.72, blue: 0.95)
     static let heat = Color(red: 1.00, green: 0.45, blue: 0.35)
+    static let power = Color(red: 0.96, green: 0.68, blue: 0.18)
+    static let gpu = Color(red: 0.68, green: 0.48, blue: 0.96)
 
     /// 面板使用不透明背景，避免后方窗口与壁纸透出造成“遮挡感”。
     static let panelBackground = Color(nsColor: .windowBackgroundColor)
@@ -37,6 +39,14 @@ enum Palette {
         switch c {
         case ..<60: return memory
         case ..<80: return Color(red: 1.0, green: 0.68, blue: 0.20)
+        default: return heat
+        }
+    }
+
+    static func powerLevel(_ watts: Double) -> Color {
+        switch watts {
+        case ..<20: return memory
+        case ..<50: return power
         default: return heat
         }
     }

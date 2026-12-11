@@ -33,6 +33,7 @@ struct SensorReading: Equatable {
     var temperatureStatus: SensorAvailability
     var fans: [FanReading]
     var fanStatus: SensorAvailability
+    var systemPower: Double? = nil   // SMC PSTR 整机功耗（无电池机型兜底）
 }
 
 enum FourCC {
@@ -95,6 +96,8 @@ final class SMCSensors {
 
     private var cpuKeys: [Key] = []
     private var gpuKeys: [Key] = []
+    private var systemPowerKey: Key?
+    private var systemPowerChecked = false
     private var fanCount = 0
     private var fanKeys: [(current: Key, min: Double?, max: Double?)] = []
     private var opened = false
@@ -111,6 +114,23 @@ final class SMCSensors {
     static let maxGPUKeys = 4
 
     deinit { zsmc_close() }
+
+    /// 仅读取单个 SMC 键 PSTR（耗时约 0.2ms），无需枚举全部温度/风扇键。
+    func sampleSystemPower() -> Double? {
+        if !opened {
+            opened = zsmc_open() == 0
+        }
+        guard opened else { return nil }
+        if !systemPowerChecked {
+            systemPowerKey = keyIfPresent("PSTR")
+            systemPowerChecked = true
+        }
+        return readSystemPowerKey()
+    }
+
+    private func readSystemPowerKey() -> Double? {
+        systemPowerKey.flatMap(read).flatMap { PowerMath.isPlausibleWatts($0) && $0 > 0 ? $0 : nil }
+    }
 
     /// 从列表中等间隔挑选至多 limit 个元素，覆盖不同核心簇。
     static func spread<T>(_ items: [T], limit: Int) -> [T] {
@@ -146,11 +166,13 @@ final class SMCSensors {
         } else {
             fanStatus = fans.isEmpty ? .unavailable : .available
         }
+        let systemPower = readSystemPowerKey()
         return SensorReading(
             cpuTemperature: cpu.isEmpty ? nil : cpu.reduce(0, +) / Double(cpu.count),
             cpuTemperatureMax: cpu.max(),
             gpuTemperature: gpu.isEmpty ? nil : gpu.reduce(0, +) / Double(gpu.count),
-            temperatureStatus: tempStatus, fans: fans, fanStatus: fanStatus)
+            temperatureStatus: tempStatus, fans: fans, fanStatus: fanStatus,
+            systemPower: systemPower)
     }
 
     private func read(_ key: Key) -> Double? {
@@ -201,6 +223,10 @@ final class SMCSensors {
         }
         cpuKeys = SMCSensors.spread(cpu, limit: SMCSensors.maxCPUKeys)
         gpuKeys = SMCSensors.spread(gpu, limit: SMCSensors.maxGPUKeys)
+        if !systemPowerChecked {
+            systemPowerKey = keyIfPresent("PSTR")
+            systemPowerChecked = true
+        }
 
         if let numKey = keyIfPresent("FNum"), let n = read(numKey) {
             fanCount = Int(n)

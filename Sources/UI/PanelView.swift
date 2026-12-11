@@ -147,6 +147,7 @@ struct OverviewContent: View {
                 SensorsCard(sensors: s?.sensors, unit: settings.temperatureUnit)
             }
             .fixedSize(horizontal: false, vertical: true)
+            PowerCard(power: s?.power, history: store.powerHistory.elements)
         }
         .id(settings.appLanguage)
     }
@@ -428,6 +429,156 @@ private struct SensorsCard: View {
                 Unavailable(text: L10n.text("读取中…"))
             }
         }
+    }
+}
+
+// MARK: - 功率
+
+private struct PowerCard: View {
+    var power: PowerReading?
+    var history: [Double]
+
+    var body: some View {
+        Card {
+            CardHeader(symbol: "bolt.fill", title: L10n.text("功率"), tint: Palette.power, trailing: sourceBadge)
+            if let p = power {
+                if p.availability == .available {
+                    let accent = p.systemWatts.map(Palette.powerLevel) ?? Palette.power
+                    let ceiling = PowerMath.chartCeiling(for: history)
+                    HStack(alignment: .center, spacing: 12) {
+                        VStack(alignment: .leading, spacing: 4) {
+                            systemValueView(p.systemWatts, tint: accent)
+                            StatRow(label: "CPU", value: p.cpuWatts.map { Fmt.watts($0) } ?? "--", dot: Palette.cpu)
+                            StatRow(label: "GPU", value: p.gpuWatts.map { Fmt.watts($0) } ?? "--", dot: Palette.gpu)
+                        }
+                        .frame(width: 112)
+                        powerChart(history: history, ceiling: ceiling, color: accent)
+                            .frame(height: 64)
+                    }
+                    if hasExtraRows(p) {
+                        Divider().opacity(0.5)
+                        if p.aneWatts != nil || p.dramWatts != nil || p.packageWatts != nil {
+                            chipDetailsRow(p)
+                        }
+                        if p.isExternalConnected, let input = p.inputWatts {
+                            StatRow(label: L10n.text("电源输入"), value: inputDetail(input, voltage: p.inputVoltage, current: p.inputCurrent))
+                        }
+                        if let bat = p.batteryWatts {
+                            StatRow(label: L10n.text("电池功率"), value: "\(Fmt.signedWatts(bat)) · \(batteryStatus(p, watts: bat))")
+                        }
+                    }
+                } else {
+                    Unavailable(text: L10n.text("不可用（未找到可读功耗传感器）"))
+                }
+            } else {
+                Unavailable(text: L10n.text("读取中…"))
+            }
+        }
+    }
+
+    @ViewBuilder private func systemValueView(_ watts: Double?, tint: Color) -> some View {
+        if let watts {
+            let number = watts >= 100 ? "\(Int(watts.rounded()))" : String(format: "%.1f", watts)
+            BigValue(value: number, unit: "W", tint: tint)
+        } else {
+            BigValue(value: "--", unit: "W", tint: .primary)
+        }
+    }
+
+    private func powerChart(history: [Double], ceiling: Double, color: Color) -> some View {
+        let levels = [ceiling, ceiling * 0.75, ceiling * 0.5, ceiling * 0.25]
+        let topPad: CGFloat = 5
+        let bottomPad: CGFloat = 2
+        return HStack(spacing: 4) {
+            ZStack {
+                GeometryReader { geo in
+                    let plotHeight = max(geo.size.height - topPad - bottomPad, 1)
+                    Path { p in
+                        for level in levels {
+                            let y = topPad + plotHeight * CGFloat(1 - level / ceiling)
+                            p.move(to: CGPoint(x: 0, y: y))
+                            p.addLine(to: CGPoint(x: geo.size.width, y: y))
+                        }
+                    }
+                    .stroke(Color.primary.opacity(0.11), style: StrokeStyle(lineWidth: 0.75, dash: [2, 3]))
+                }
+                Sparkline(values: history, maxValue: ceiling, color: color)
+                    .padding(.top, topPad)
+                    .padding(.bottom, bottomPad)
+            }
+            GeometryReader { geo in
+                let plotHeight = max(geo.size.height - topPad - bottomPad, 1)
+                ForEach(levels, id: \.self) { level in
+                    let y = topPad + plotHeight * CGFloat(1 - level / ceiling)
+                    Text("\(Int(level.rounded()))W")
+                        .font(.system(size: 8.5, weight: .medium).monospacedDigit())
+                        .foregroundStyle(.tertiary)
+                        .lineLimit(1)
+                        .frame(width: geo.size.width, alignment: .trailing)
+                        .position(x: geo.size.width / 2, y: y)
+                }
+            }
+            .frame(width: 28)
+        }
+    }
+
+    @ViewBuilder private func chipDetailsRow(_ p: PowerReading) -> some View {
+        HStack(spacing: 10) {
+            if let ane = p.aneWatts {
+                chipMetric(label: "ANE", value: Fmt.watts(ane))
+            }
+            if let dram = p.dramWatts {
+                chipMetric(label: "DRAM", value: Fmt.watts(dram))
+            }
+            if let pkg = p.packageWatts {
+                chipMetric(label: L10n.text("芯片封装"), value: Fmt.watts(pkg))
+            }
+            Spacer(minLength: 0)
+        }
+    }
+
+    private func chipMetric(label: String, value: String) -> some View {
+        HStack(spacing: 3) {
+            Text(label).foregroundStyle(.secondary)
+            Text(value).foregroundStyle(.primary).monospacedDigit()
+        }
+        .font(.system(size: 10.5))
+        .lineLimit(1)
+    }
+
+    private func hasExtraRows(_ p: PowerReading) -> Bool {
+        p.aneWatts != nil || p.dramWatts != nil || p.packageWatts != nil
+            || (p.isExternalConnected && p.inputWatts != nil)
+            || p.batteryWatts != nil
+    }
+
+    private var sourceBadge: String? {
+        guard let p = power, p.availability == .available else { return nil }
+        if p.isExternalConnected {
+            if let w = p.adapterWatts {
+                return String(format: L10n.text("电源 %lldW"), Int64(w))
+            }
+            return L10n.text("电源")
+        }
+        if let pct = p.batteryPercent {
+            return String(format: L10n.text("电池 %lld%%"), Int64(pct))
+        }
+        return nil
+    }
+
+    private func inputDetail(_ watts: Double, voltage: Double?, current: Double?) -> String {
+        let base = Fmt.watts(watts)
+        if let v = voltage, let c = current {
+            return String(format: "%@ · %.1fV × %.2fA", base, v, c)
+        }
+        return base
+    }
+
+    private func batteryStatus(_ p: PowerReading, watts: Double) -> String {
+        if watts > 0.1 { return L10n.text("充电中") }
+        if watts < -0.1 { return L10n.text("放电") }
+        if p.batteryPercent == 100 && !p.isCharging { return L10n.text("已充满") }
+        return L10n.text("未充电")
     }
 }
 

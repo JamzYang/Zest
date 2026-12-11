@@ -54,6 +54,9 @@ enum MenuBarContent {
                 let fans = snapshot?.sensors?.fans ?? []
                 let rpm = fans.map(\.rpm).max()
                 return .metric(item: item, value: rpm.map { "\(Int($0.rounded()))" } ?? "N/A", label: "RPM")
+            case .power:
+                let w = snapshot?.power?.systemWatts
+                return .metric(item: item, value: w.map { Fmt.compactWatts($0) } ?? "N/A", label: "PWR")
             case .network:
                 let n = snapshot?.network
                 return .rates(up: n.map { speed($0.uploadRate) } ?? SpeedText(number: "--", unit: " K/s"),
@@ -140,6 +143,8 @@ final class MenuBarRenderer {
             w = max(textWidth("8888", valueFont), textWidth("RPM", labelFont))
         case .temperature:
             w = max(textWidth("188°", valueFont), textWidth("TEMP", labelFont))
+        case .power:
+            w = max(textWidth("99.9W", valueFont), textWidth("188W", valueFont), textWidth("PWR", labelFont))
         case .cpu, .memory, .disk:
             w = max(30, textWidth("100%", valueFont))
         }

@@ -44,3 +44,8 @@ Zest 不包含 Lemon Cleaner 的清理、卸载、重复文件、隐私清理等
 - 许可：Creative Commons Attribution 4.0 International（CC BY 4.0），https://db-ip.com/db/lite.php
 - 署名：**IP Geolocation by DB-IP**（https://db-ip.com）。应用内网络监控总览页显示此署名。
 - 转换脚本：`Tools/build_geoip.py`（仅做格式转换：合并相邻同值区间、IPv6 取前 64 位，不改变归属信息）。
+
+## macmon
+
+- 项目：https://github.com/vladkens/macmon （MIT License）
+- `Sources/Core/PowerSampler.swift` 中用于在 macOS 27 上读取 Apple Silicon 芯片分项功耗的 `AppleCLPC` 报告 ID 映射表参考自 `macmon` 的公开驱动映射数据。

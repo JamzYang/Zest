@@ -325,6 +325,23 @@
         }
       }
     },
+    "%lld 分钟" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 分钟"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld minutes"
+          }
+        }
+      }
+    },
     "%lld 条" : {
       "comment" : "国家或服务商行末的连接条数，列很窄。%lld 是条数。",
       "extractionState" : "manual",
@@ -411,6 +428,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 秒"
+          }
+        }
+      }
+    },
+    "%lld 秒后自动退出" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 秒后自动退出"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exits automatically in %lld seconds"
           }
         }
       }
@@ -627,6 +661,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "CPU 温度"
+          }
+        }
+      }
+    },
+    "Dock 固定屏幕" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dock 固定屏幕"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep Dock on"
+          }
+        }
+      }
+    },
+    "Dock 锁定已被系统暂停，请重新开启。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dock 锁定已被系统暂停，请重新开启。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS paused Dock lock. Turn it on again."
           }
         }
       }
@@ -1063,6 +1131,23 @@
         }
       }
     },
+    "tool.off" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已关闭"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off"
+          }
+        }
+      }
+    },
     "traffic.download" : {
       "comment" : "下行流量。连接表字节数列，与其他下载指标同义。 | 网络流量方向「下载」。KPI、图例、实时图系列名和目的地表头同一意思，共用此键。",
       "extractionState" : "manual",
@@ -1279,6 +1364,24 @@
         }
       }
     },
+    "不可用（未找到可读功耗传感器）" : {
+      "comment" : "功率卡片无可读传感器时的提示",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unavailable (no readable power sensors)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可用（未找到可读功耗传感器）"
+          }
+        }
+      }
+    },
     "严重" : {
       "comment" : "内存压力为严重。",
       "extractionState" : "manual",
@@ -1293,6 +1396,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "严重"
+          }
+        }
+      }
+    },
+    "主显示器" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主显示器"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Main display"
           }
         }
       }
@@ -1329,6 +1449,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "交换"
+          }
+        }
+      }
+    },
+    "亮屏 / 合盖模式时长" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "亮屏 / 合盖模式时长"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep-awake / closed-lid duration"
           }
         }
       }
@@ -1383,6 +1520,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "仅警告"
+          }
+        }
+      }
+    },
+    "保持亮屏" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持亮屏"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep awake"
           }
         }
       }
@@ -1455,6 +1609,41 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停转"
+          }
+        }
+      }
+    },
+    "充电中" : {
+      "comment" : "电池正在充电时的状态文字",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充电中"
+          }
+        }
+      }
+    },
+    "全屏黑色背景方便清洁；按 Esc 或点击退出。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全屏黑色背景方便清洁；按 Esc 或点击退出。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A full-screen black background for cleaning. Press Esc or click Exit."
           }
         }
       }
@@ -1545,6 +1734,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关闭中"
+          }
+        }
+      }
+    },
+    "关闭提示" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭提示"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dismiss message"
           }
         }
       }
@@ -1675,6 +1881,40 @@
         }
       }
     },
+    "切换系统深浅色；首次使用需要允许自动化控制 System Events。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切换系统深浅色；首次使用需要允许自动化控制 System Events。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch system appearance. Allow automation of System Events on first use."
+          }
+        }
+      }
+    },
+    "切换系统菜单栏自动隐藏；需要自动化权限。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切换系统菜单栏自动隐藏；需要自动化权限。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggle automatic menu bar hiding. Requires Automation permission."
+          }
+        }
+      }
+    },
     "刷新" : {
       "comment" : "局域网页重新读取 ARP 表的按钮。",
       "extractionState" : "manual",
@@ -1707,6 +1947,58 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刷新频率"
+          }
+        }
+      }
+    },
+    "剩余 %lld 分钟" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "剩余 %lld 分钟"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld minutes remaining"
+          }
+        }
+      }
+    },
+    "功率" : {
+      "comment" : "概览面板功率卡片标题",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "功率"
+          }
+        }
+      }
+    },
+    "包含 ⌘、⌥ 或 ⌃；Esc 取消，Delete 清除。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "包含 ⌘、⌥ 或 ⌃；Esc 取消，Delete 清除。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Include ⌘, ⌥ or ⌃. Esc cancels; Delete clears."
           }
         }
       }
@@ -1927,6 +2219,23 @@
         }
       }
     },
+    "合盖不休眠" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合盖不休眠"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Closed-lid awake"
+          }
+        }
+      }
+    },
     "同一应用反复新建到同一公网地址的连接（≥ 6 次），间隔在 10 秒～10 分钟之间且非常规律。" : {
       "comment" : "规则说明：周期性外连。",
       "extractionState" : "manual",
@@ -2017,6 +2326,23 @@
         }
       }
     },
+    "启用工具，拖动调整顺序" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启用工具，拖动调整顺序"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable tools and drag to reorder"
+          }
+        }
+      }
+    },
     "告警" : {
       "comment" : "告警页标题。与侧边栏页签同义。 | 网络窗口侧边栏页签，与告警页标题同义",
       "extractionState" : "manual",
@@ -2103,6 +2429,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "基于连接元数据的规则检测，不检查通信内容"
+          }
+        }
+      }
+    },
+    "处理中…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "处理中…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Working…"
           }
         }
       }
@@ -2233,6 +2576,23 @@
         }
       }
     },
+    "尚未启用工具，请在设置中选择。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚未启用工具，请在设置中选择。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No tools enabled. Choose tools in Settings."
+          }
+        }
+      }
+    },
     "局域网" : {
       "comment" : "连接范围筛选，以及局域网页标题。与地址范围同义。 | 网络窗口侧边栏页签，与局域网范围同义 | 连接地址范围。与局域网页标题同一含义。",
       "extractionState" : "manual",
@@ -2287,6 +2647,40 @@
         }
       }
     },
+    "屏幕清洁中" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "屏幕清洁中"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleaning screen"
+          }
+        }
+      }
+    },
+    "工具" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "工具"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tools"
+          }
+        }
+      }
+    },
     "已保存 %@" : {
       "comment" : "24 小时图卡片右上角。%@ 是已经格式化好的流量大小，例如 12 MB。",
       "extractionState" : "manual",
@@ -2319,6 +2713,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已停止"
+          }
+        }
+      }
+    },
+    "已充满" : {
+      "comment" : "电池满电且未继续充电时的状态文字",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charged"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已充满"
           }
         }
       }
@@ -2373,6 +2785,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已建立"
+          }
+        }
+      }
+    },
+    "已开启" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已开启"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On"
           }
         }
       }
@@ -2449,6 +2878,23 @@
         }
       }
     },
+    "常用操作，触手可及" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "常用操作，触手可及"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Everyday actions, one click away"
+          }
+        }
+      }
+    },
     "应用流量" : {
       "comment" : "网络页应用流量卡片标题",
       "extractionState" : "manual",
@@ -2463,6 +2909,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "应用流量"
+          }
+        }
+      }
+    },
+    "废纸篓中的项目将被永久删除，此操作无法撤销。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "废纸篓中的项目将被永久删除，此操作无法撤销。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items in the Trash will be permanently deleted. This cannot be undone."
           }
         }
       }
@@ -2665,6 +3128,91 @@
         }
       }
     },
+    "快捷工具" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快捷工具"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quick tools"
+          }
+        }
+      }
+    },
+    "快捷工具定制版：已停用官方自动更新，以保留定制功能。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快捷工具定制版：已停用官方自动更新，以保留定制功能。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom Quick Tools edition. Official automatic updates are disabled to preserve your features."
+          }
+        }
+      }
+    },
+    "快捷键仅对已启用工具生效。省电和合盖模式会请求管理员授权；清洁模式可用 ⌃⌥⌘ Esc 紧急退出。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快捷键仅对已启用工具生效。省电和合盖模式会请求管理员授权；清洁模式可用 ⌃⌥⌘ Esc 紧急退出。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcuts apply to enabled tools. Power modes request administrator authorization. Emergency cleaning exit: ⌃⌥⌘ Esc."
+          }
+        }
+      }
+    },
+    "快捷键被系统或其他应用占用，请重新设置。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快捷键被系统或其他应用占用，请重新设置。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This shortcut is reserved by macOS or another app. Choose another."
+          }
+        }
+      }
+    },
+    "快捷键需要包含 ⌘、⌥ 或 ⌃ 修饰键。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "快捷键需要包含 ⌘、⌥ 或 ⌃ 修饰键。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Include a Command, Option, or Control modifier."
+          }
+        }
+      }
+    },
     "忽略“%1$@”的此类告警" : {
       "comment" : "忽略某个应用的这类告警。%1$@ 为应用名。英文语序不同，因此使用序号占位符。",
       "extractionState" : "manual",
@@ -2827,6 +3375,23 @@
         }
       }
     },
+    "所选显示器不可用，请在快捷工具设置中重新选择。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选显示器不可用，请在快捷工具设置中重新选择。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The selected display is unavailable. Choose another in Quick Tools settings."
+          }
+        }
+      }
+    },
     "打开系统设置" : {
       "comment" : "打开系统设置里本地网络权限的按钮。",
       "extractionState" : "manual",
@@ -2859,6 +3424,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "拓扑"
+          }
+        }
+      }
+    },
+    "按 Esc 或点击下方按钮退出。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按 Esc 或点击下方按钮退出。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press Esc or click the button below to exit."
           }
         }
       }
@@ -3007,6 +3589,42 @@
         }
       }
     },
+    "放电" : {
+      "comment" : "电池正在放电时的状态文字",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discharging"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放电"
+          }
+        }
+      }
+    },
+    "整机功耗" : {
+      "comment" : "菜单栏与设置页中的整机实时功耗项目标题",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Power"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整机功耗"
+          }
+        }
+      }
+    },
     "新的联网应用" : {
       "comment" : "告警标题，出现在告警列表和系统通知标题",
       "extractionState" : "manual",
@@ -3057,6 +3675,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无法修改登录项：%@"
+          }
+        }
+      }
+    },
+    "无法创建保持亮屏会话。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建保持亮屏会话。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not start a keep-awake session."
+          }
+        }
+      }
+    },
+    "无法启用 Dock 锁定，请检查辅助功能权限。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法启用 Dock 锁定，请检查辅助功能权限。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not lock Dock. Check Accessibility permission."
+          }
+        }
+      }
+    },
+    "无法屏蔽键盘输入，请检查辅助功能权限。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法屏蔽键盘输入，请检查辅助功能权限。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not block keyboard input. Check Accessibility permission."
+          }
+        }
+      }
+    },
+    "无法注册快捷键监听。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法注册快捷键监听。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not register keyboard shortcuts."
           }
         }
       }
@@ -3115,6 +3801,23 @@
         }
       }
     },
+    "显示器配置已变化，Dock 锁定已关闭，请确认目标屏幕后重新开启。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示器配置已变化，Dock 锁定已关闭，请确认目标屏幕后重新开启。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displays changed. Dock lock was turned off. Check the target display and enable it again."
+          }
+        }
+      }
+    },
     "显示监听端口" : {
       "comment" : "连接页筛选复选框。",
       "extractionState" : "manual",
@@ -3147,6 +3850,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "显示项目（拖动调整顺序）"
+          }
+        }
+      }
+    },
+    "普通按键已屏蔽。紧急退出：⌃⌥⌘ Esc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "普通按键已屏蔽。紧急退出：⌃⌥⌘ Esc"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordinary keys are blocked. Emergency exit: ⌃⌥⌘ Esc"
           }
         }
       }
@@ -3201,6 +3921,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暂无流量"
+          }
+        }
+      }
+    },
+    "暂时屏蔽普通键盘输入；点击退出或等待倒计时恢复。电源键和 Touch ID 不受控制。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时屏蔽普通键盘输入；点击退出或等待倒计时恢复。电源键和 Touch ID 不受控制。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporarily block ordinary keys. Click Exit or wait for the countdown. Power and Touch ID keys are not controlled."
           }
         }
       }
@@ -3421,6 +4158,24 @@
         }
       }
     },
+    "未充电" : {
+      "comment" : "接通电源但暂缓充电（如 80% 上限）时的状态文字",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not Charging"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未充电"
+          }
+        }
+      }
+    },
     "未发现异常" : {
       "comment" : "最近告警为空，或告警页在当前筛选下没有告警。",
       "extractionState" : "manual",
@@ -3489,6 +4244,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未知处理器"
+          }
+        }
+      }
+    },
+    "未连接的显示器" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未连接的显示器"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnected display"
           }
         }
       }
@@ -3727,6 +4499,24 @@
         }
       }
     },
+    "检查更新…" : {
+      "comment" : "关于页按钮，立即检查 Sparkle 更新。",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for Updates…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查更新…"
+          }
+        }
+      }
+    },
     "检测规则" : {
       "comment" : "告警页规则卡片标题。",
       "extractionState" : "manual",
@@ -3835,6 +4625,57 @@
         }
       }
     },
+    "此 Mac 无合盖功能" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 无合盖功能"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No laptop lid"
+          }
+        }
+      }
+    },
+    "此 Mac 没有合盖功能。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 没有合盖功能。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This Mac does not have a laptop lid."
+          }
+        }
+      }
+    },
+    "此快捷键已分配给其他工具。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此快捷键已分配给其他工具。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This shortcut is assigned to another tool."
+          }
+        }
+      }
+    },
     "此进程不提供结束操作" : {
       "comment" : "单个受保护进程的禁用菜单项",
       "extractionState" : "manual",
@@ -3867,6 +4708,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每分钟保存各应用的收发字节与告警到本机（~/Library/Application Support），24 小时前的数据自动删除，不会上传。"
+          }
+        }
+      }
+    },
+    "每天向 zest.bytenote.net 查询一次是否有新版本。" : {
+      "comment" : "关于页自动检查说明。域名不翻译。",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checks zest.bytenote.net once a day for a new version."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每天向 zest.bytenote.net 查询一次是否有新版本。"
           }
         }
       }
@@ -4069,6 +4928,91 @@
         }
       }
     },
+    "深色模式" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "深色模式"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark mode"
+          }
+        }
+      }
+    },
+    "清倒废纸篓" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清倒废纸篓"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty Trash"
+          }
+        }
+      }
+    },
+    "清洁屏幕" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清洁屏幕"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean screen"
+          }
+        }
+      }
+    },
+    "清洁模式自动退出" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清洁模式自动退出"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleaning timeout"
+          }
+        }
+      }
+    },
+    "清洁键盘" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清洁键盘"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean keyboard"
+          }
+        }
+      }
+    },
     "清空" : {
       "comment" : "清空当前告警列表的按钮。",
       "extractionState" : "manual",
@@ -4083,6 +5027,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清空"
+          }
+        }
+      }
+    },
+    "清空 Finder 废纸篓；执行前需要确认，清空后无法撤销。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清空 Finder 废纸篓；执行前需要确认，清空后无法撤销。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty the Finder Trash after confirmation. This cannot be undone."
+          }
+        }
+      }
+    },
+    "清空废纸篓" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清空废纸篓"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty Trash"
+          }
+        }
+      }
+    },
+    "清空废纸篓？" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清空废纸篓？"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty the Trash?"
           }
         }
       }
@@ -4119,6 +5114,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "温度单位"
+          }
+        }
+      }
+    },
+    "点按执行" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点按执行"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run"
           }
         }
       }
@@ -4209,6 +5221,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "用户"
+          }
+        }
+      }
+    },
+    "电池 %lld%%" : {
+      "comment" : "功率卡片右上角使用电池供电时的徽标",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery %lld%%"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电池 %lld%%"
+          }
+        }
+      }
+    },
+    "电池功率" : {
+      "comment" : "功率卡片中电池实时充放电行标签",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Power"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电池功率"
+          }
+        }
+      }
+    },
+    "电源" : {
+      "comment" : "功率卡片右上角接通电源时的徽标",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AC Power"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电源"
+          }
+        }
+      }
+    },
+    "电源 %lldW" : {
+      "comment" : "功率卡片右上角接通电源且读到适配器额定功率时的徽标",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AC %lldW"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电源 %lldW"
+          }
+        }
+      }
+    },
+    "电源输入" : {
+      "comment" : "功率卡片中电源适配器实时输入行标签",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power In"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电源输入"
           }
         }
       }
@@ -4375,6 +5477,40 @@
         }
       }
     },
+    "直到手动关闭" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直到手动关闭"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Until turned off"
+          }
+        }
+      }
+    },
+    "省电模式" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "省电模式"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Low power"
+          }
+        }
+      }
+    },
     "确认清除全部历史？" : {
       "comment" : "清除网络历史按钮的二次确认文案",
       "extractionState" : "manual",
@@ -4465,6 +5601,40 @@
         }
       }
     },
+    "立即启动系统屏幕保护程序。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "立即启动系统屏幕保护程序。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start the system screen saver."
+          }
+        }
+      }
+    },
+    "立即锁定 Mac；需要辅助功能权限。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "立即锁定 Mac；需要辅助功能权限。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock your Mac immediately. Requires Accessibility permission."
+          }
+        }
+      }
+    },
     "等待关闭" : {
       "comment" : "连接表状态列：TCP CloseWait。",
       "extractionState" : "manual",
@@ -4483,6 +5653,23 @@
         }
       }
     },
+    "管理快捷工具" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "管理快捷工具"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage quick tools"
+          }
+        }
+      }
+    },
     "系统关键进程，不提供结束操作" : {
       "comment" : "受保护系统进程的禁用菜单项",
       "extractionState" : "manual",
@@ -4497,6 +5684,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "系统关键进程，不提供结束操作"
+          }
+        }
+      }
+    },
+    "系统操作未完成。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系统操作未完成。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system operation did not complete."
           }
         }
       }
@@ -4551,6 +5755,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "统计"
+          }
+        }
+      }
+    },
+    "缺少电源会话脚本，请重新构建应用。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缺少电源会话脚本，请重新构建应用。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The power-session script is missing. Rebuild the app."
           }
         }
       }
@@ -4735,6 +5956,111 @@
         }
       }
     },
+    "自动下载并安装更新" : {
+      "comment" : "关于页。对应 Sparkle 的自动下载并安装。",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download and install updates automatically"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动下载并安装更新"
+          }
+        }
+      }
+    },
+    "自动化权限" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动化权限"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automation"
+          }
+        }
+      }
+    },
+    "自动检查更新" : {
+      "comment" : "关于页。每天检查 Sparkle appcast。",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for updates automatically"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动检查更新"
+          }
+        }
+      }
+    },
+    "自动隐藏菜单栏" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动隐藏菜单栏"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide menu bar"
+          }
+        }
+      }
+    },
+    "芯片封装" : {
+      "comment" : "功率卡片中芯片封装功耗标签",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SoC"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "芯片封装"
+          }
+        }
+      }
+    },
+    "若权限被拒绝，请在系统设置 › 隐私与安全性中检查自动化或辅助功能。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若权限被拒绝，请在系统设置 › 隐私与安全性中检查自动化或辅助功能。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If permission was denied, check Automation or Accessibility under System Settings > Privacy & Security."
+          }
+        }
+      }
+    },
     "范围" : {
       "comment" : "连接表列：公网、局域网或保留。 | 目的地表头：连接范围，如公网或局域网。",
       "extractionState" : "manual",
@@ -4825,6 +6151,23 @@
         }
       }
     },
+    "设置快捷键" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置快捷键"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set shortcut"
+          }
+        }
+      }
+    },
     "详细连接" : {
       "comment" : "应用流量卡片末尾打开网络窗口的链接",
       "extractionState" : "manual",
@@ -4857,6 +6200,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "语言"
+          }
+        }
+      }
+    },
+    "请在系统设置 › 隐私与安全性 › 辅助功能中允许 Zest，然后再次点击此工具。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在系统设置 › 隐私与安全性 › 辅助功能中允许 Zest，然后再次点击此工具。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Zest under System Settings > Privacy & Security > Accessibility, then click this tool again."
+          }
+        }
+      }
+    },
+    "请按快捷键…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请按快捷键…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press shortcut…"
           }
         }
       }
@@ -4987,6 +6364,23 @@
         }
       }
     },
+    "辅助功能权限" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "辅助功能权限"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility"
+          }
+        }
+      }
+    },
     "过热" : {
       "comment" : "散热状态过热。",
       "extractionState" : "manual",
@@ -5019,6 +6413,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "运行 %@"
+          }
+        }
+      }
+    },
+    "进入屏保" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "进入屏保"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen saver"
           }
         }
       }
@@ -5113,6 +6524,23 @@
         }
       }
     },
+    "连接至少两台显示器后才能锁定 Dock。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接至少两台显示器后才能锁定 Dock。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect at least two displays to lock Dock."
+          }
+        }
+      }
+    },
     "退出 Zest" : {
       "comment" : "页脚电源按钮的帮助提示",
       "extractionState" : "manual",
@@ -5185,6 +6613,23 @@
         }
       }
     },
+    "退出清洁模式" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出清洁模式"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit cleaning"
+          }
+        }
+      }
+    },
     "选择一个应用，查看它连接了哪里、用了多少流量" : {
       "comment" : "尚未选中应用时右侧的空状态说明。",
       "extractionState" : "manual",
@@ -5239,6 +6684,108 @@
         }
       }
     },
+    "部分工具首次使用需要系统授权。临时模式到期或退出 Zest 后自动结束。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "部分工具首次使用需要系统授权。临时模式到期或退出 Zest 后自动结束。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some tools request permission on first use. Temporary modes end on timeout or when Zest quits."
+          }
+        }
+      }
+    },
+    "锁定 Dock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "锁定 Dock"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock Dock"
+          }
+        }
+      }
+    },
+    "锁屏" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "锁屏"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock screen"
+          }
+        }
+      }
+    },
+    "键盘清洁中" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "键盘清洁中"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleaning keyboard"
+          }
+        }
+      }
+    },
+    "阻止屏幕因闲置而关闭，计时结束或退出 Zest 后恢复。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "阻止屏幕因闲置而关闭，计时结束或退出 Zest 后恢复。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the display awake until timeout or until Zest quits."
+          }
+        }
+      }
+    },
+    "阻止鼠标在其他屏幕边缘唤出 Dock。需要辅助功能权限，会避开这些边缘的 4 个点；可随时关闭。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "阻止鼠标在其他屏幕边缘唤出 Dock。需要辅助功能权限，会避开这些边缘的 4 个点；可随时关闭。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prevent Dock from appearing at other display edges. Requires Accessibility. The pointer avoids 4 points at those edges; disable anytime."
+          }
+        }
+      }
+    },
     "隐私评分" : {
       "comment" : "总览 KPI 与隐私评分卡片的标题。",
       "extractionState" : "manual",
@@ -5289,6 +6836,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "需要在“系统设置 › 通用 › 登录项”中允许 Zest。"
+          }
+        }
+      }
+    },
+    "需要多显示器" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "需要多显示器"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiple displays"
+          }
+        }
+      }
+    },
+    "需要管理员授权，临时关闭系统睡眠；关闭、到期或 Zest 退出后由独立守护进程恢复原设置。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "需要管理员授权，临时关闭系统睡眠；关闭、到期或 Zest 退出后由独立守护进程恢复原设置。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporarily disable system sleep with administrator authorization. An independent watcher restores the original setting on timeout, disable, or app exit."
+          }
+        }
+      }
+    },
+    "需要管理员授权，同时切换电池和接通电源时的低电量模式；退出 Zest 后保留。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "需要管理员授权，同时切换电池和接通电源时的低电量模式；退出 Zest 后保留。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggle Low Power Mode for battery and AC power with administrator authorization. This setting remains after Zest quits."
           }
         }
       }
@@ -5401,78 +6999,6 @@
         }
       }
     },
-    "自动下载并安装更新" : {
-      "comment" : "关于页。对应 Sparkle 的自动下载并安装。",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Download and install updates automatically"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动下载并安装更新"
-          }
-        }
-      }
-    },
-    "自动检查更新" : {
-      "comment" : "关于页。每天检查 Sparkle appcast。",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Check for updates automatically"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动检查更新"
-          }
-        }
-      }
-    },
-    "检查更新…" : {
-      "comment" : "关于页按钮，立即检查 Sparkle 更新。",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Check for Updates…"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "检查更新…"
-          }
-        }
-      }
-    },
-    "每天向 zest.bytenote.net 查询一次是否有新版本。" : {
-      "comment" : "关于页自动检查说明。域名不翻译。",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Checks zest.bytenote.net once a day for a new version."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每天向 zest.bytenote.net 查询一次是否有新版本。"
-          }
-        }
-      }
-    },
     "，%@ 版" : {
       "comment" : "IP 归属地脚注里的数据月份，%@ 如 2025-08。紧挨 DB-IP 署名之后。",
       "extractionState" : "manual",
@@ -5487,1298 +7013,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "，%@ 版"
-          }
-        }
-      }
-    },
-    "%lld 分钟" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 分钟"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld minutes"
-          }
-        }
-      }
-    },
-    "%lld 秒后自动退出" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 秒后自动退出"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exits automatically in %lld seconds"
-          }
-        }
-      }
-    },
-    "Dock 固定屏幕" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dock 固定屏幕"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keep Dock on"
-          }
-        }
-      }
-    },
-    "Dock 锁定已被系统暂停，请重新开启。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dock 锁定已被系统暂停，请重新开启。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "macOS paused Dock lock. Turn it on again."
-          }
-        }
-      }
-    },
-    "主显示器" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主显示器"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Main display"
-          }
-        }
-      }
-    },
-    "亮屏 / 合盖模式时长" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "亮屏 / 合盖模式时长"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keep-awake / closed-lid duration"
-          }
-        }
-      }
-    },
-    "保持亮屏" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保持亮屏"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keep awake"
-          }
-        }
-      }
-    },
-    "全屏黑色背景方便清洁；按 Esc 或点击退出。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全屏黑色背景方便清洁；按 Esc 或点击退出。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A full-screen black background for cleaning. Press Esc or click Exit."
-          }
-        }
-      }
-    },
-    "关闭提示" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "关闭提示"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dismiss message"
-          }
-        }
-      }
-    },
-    "切换系统深浅色；首次使用需要允许自动化控制 System Events。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切换系统深浅色；首次使用需要允许自动化控制 System Events。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Switch system appearance. Allow automation of System Events on first use."
-          }
-        }
-      }
-    },
-    "切换系统菜单栏自动隐藏；需要自动化权限。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切换系统菜单栏自动隐藏；需要自动化权限。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toggle automatic menu bar hiding. Requires Automation permission."
-          }
-        }
-      }
-    },
-    "剩余 %lld 分钟" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "剩余 %lld 分钟"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld minutes remaining"
-          }
-        }
-      }
-    },
-    "包含 ⌘、⌥ 或 ⌃；Esc 取消，Delete 清除。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "包含 ⌘、⌥ 或 ⌃；Esc 取消，Delete 清除。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Include ⌘, ⌥ or ⌃. Esc cancels; Delete clears."
-          }
-        }
-      }
-    },
-    "合盖不休眠" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "合盖不休眠"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Closed-lid awake"
-          }
-        }
-      }
-    },
-    "启用工具，拖动调整顺序" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "启用工具，拖动调整顺序"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enable tools and drag to reorder"
-          }
-        }
-      }
-    },
-    "处理中…" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "处理中…"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Working…"
-          }
-        }
-      }
-    },
-    "尚未启用工具，请在设置中选择。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚未启用工具，请在设置中选择。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No tools enabled. Choose tools in Settings."
-          }
-        }
-      }
-    },
-    "屏幕清洁中" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "屏幕清洁中"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cleaning screen"
-          }
-        }
-      }
-    },
-    "工具" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工具"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tools"
-          }
-        }
-      }
-    },
-    "已开启" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已开启"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "On"
-          }
-        }
-      }
-    },
-    "常用操作，触手可及" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "常用操作，触手可及"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Everyday actions, one click away"
-          }
-        }
-      }
-    },
-    "废纸篓中的项目将被永久删除，此操作无法撤销。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "废纸篓中的项目将被永久删除，此操作无法撤销。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Items in the Trash will be permanently deleted. This cannot be undone."
-          }
-        }
-      }
-    },
-    "快捷工具" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷工具"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quick tools"
-          }
-        }
-      }
-    },
-    "快捷工具定制版：已停用官方自动更新，以保留定制功能。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷工具定制版：已停用官方自动更新，以保留定制功能。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Custom Quick Tools edition. Official automatic updates are disabled to preserve your features."
-          }
-        }
-      }
-    },
-    "快捷键仅对已启用工具生效。省电和合盖模式会请求管理员授权；清洁模式可用 ⌃⌥⌘ Esc 紧急退出。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷键仅对已启用工具生效。省电和合盖模式会请求管理员授权；清洁模式可用 ⌃⌥⌘ Esc 紧急退出。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Shortcuts apply to enabled tools. Power modes request administrator authorization. Emergency cleaning exit: ⌃⌥⌘ Esc."
-          }
-        }
-      }
-    },
-    "快捷键被系统或其他应用占用，请重新设置。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷键被系统或其他应用占用，请重新设置。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This shortcut is reserved by macOS or another app. Choose another."
-          }
-        }
-      }
-    },
-    "快捷键需要包含 ⌘、⌥ 或 ⌃ 修饰键。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快捷键需要包含 ⌘、⌥ 或 ⌃ 修饰键。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Include a Command, Option, or Control modifier."
-          }
-        }
-      }
-    },
-    "所选显示器不可用，请在快捷工具设置中重新选择。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所选显示器不可用，请在快捷工具设置中重新选择。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The selected display is unavailable. Choose another in Quick Tools settings."
-          }
-        }
-      }
-    },
-    "按 Esc 或点击下方按钮退出。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "按 Esc 或点击下方按钮退出。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Press Esc or click the button below to exit."
-          }
-        }
-      }
-    },
-    "无法创建保持亮屏会话。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法创建保持亮屏会话。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Could not start a keep-awake session."
-          }
-        }
-      }
-    },
-    "无法启用 Dock 锁定，请检查辅助功能权限。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法启用 Dock 锁定，请检查辅助功能权限。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Could not lock Dock. Check Accessibility permission."
-          }
-        }
-      }
-    },
-    "无法屏蔽键盘输入，请检查辅助功能权限。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法屏蔽键盘输入，请检查辅助功能权限。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Could not block keyboard input. Check Accessibility permission."
-          }
-        }
-      }
-    },
-    "无法注册快捷键监听。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法注册快捷键监听。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Could not register keyboard shortcuts."
-          }
-        }
-      }
-    },
-    "显示器配置已变化，Dock 锁定已关闭，请确认目标屏幕后重新开启。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "显示器配置已变化，Dock 锁定已关闭，请确认目标屏幕后重新开启。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Displays changed. Dock lock was turned off. Check the target display and enable it again."
-          }
-        }
-      }
-    },
-    "普通按键已屏蔽。紧急退出：⌃⌥⌘ Esc" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "普通按键已屏蔽。紧急退出：⌃⌥⌘ Esc"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ordinary keys are blocked. Emergency exit: ⌃⌥⌘ Esc"
-          }
-        }
-      }
-    },
-    "暂时屏蔽普通键盘输入；点击退出或等待倒计时恢复。电源键和 Touch ID 不受控制。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暂时屏蔽普通键盘输入；点击退出或等待倒计时恢复。电源键和 Touch ID 不受控制。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temporarily block ordinary keys. Click Exit or wait for the countdown. Power and Touch ID keys are not controlled."
-          }
-        }
-      }
-    },
-    "未连接的显示器" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未连接的显示器"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disconnected display"
-          }
-        }
-      }
-    },
-    "此 Mac 无合盖功能" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "此 Mac 无合盖功能"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No laptop lid"
-          }
-        }
-      }
-    },
-    "此 Mac 没有合盖功能。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "此 Mac 没有合盖功能。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This Mac does not have a laptop lid."
-          }
-        }
-      }
-    },
-    "此快捷键已分配给其他工具。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "此快捷键已分配给其他工具。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This shortcut is assigned to another tool."
-          }
-        }
-      }
-    },
-    "深色模式" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "深色模式"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dark mode"
-          }
-        }
-      }
-    },
-    "清倒废纸篓" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清倒废纸篓"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empty Trash"
-          }
-        }
-      }
-    },
-    "清洁屏幕" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清洁屏幕"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clean screen"
-          }
-        }
-      }
-    },
-    "清洁模式自动退出" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清洁模式自动退出"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cleaning timeout"
-          }
-        }
-      }
-    },
-    "清洁键盘" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清洁键盘"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clean keyboard"
-          }
-        }
-      }
-    },
-    "清空 Finder 废纸篓；执行前需要确认，清空后无法撤销。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清空 Finder 废纸篓；执行前需要确认，清空后无法撤销。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empty the Finder Trash after confirmation. This cannot be undone."
-          }
-        }
-      }
-    },
-    "清空废纸篓" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清空废纸篓"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empty Trash"
-          }
-        }
-      }
-    },
-    "清空废纸篓？" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清空废纸篓？"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empty the Trash?"
-          }
-        }
-      }
-    },
-    "点按执行" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "点按执行"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Run"
-          }
-        }
-      }
-    },
-    "直到手动关闭" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "直到手动关闭"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Until turned off"
-          }
-        }
-      }
-    },
-    "省电模式" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "省电模式"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Low power"
-          }
-        }
-      }
-    },
-    "立即启动系统屏幕保护程序。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "立即启动系统屏幕保护程序。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Start the system screen saver."
-          }
-        }
-      }
-    },
-    "立即锁定 Mac；需要辅助功能权限。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "立即锁定 Mac；需要辅助功能权限。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lock your Mac immediately. Requires Accessibility permission."
-          }
-        }
-      }
-    },
-    "管理快捷工具" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "管理快捷工具"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Manage quick tools"
-          }
-        }
-      }
-    },
-    "系统操作未完成。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系统操作未完成。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The system operation did not complete."
-          }
-        }
-      }
-    },
-    "缺少电源会话脚本，请重新构建应用。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "缺少电源会话脚本，请重新构建应用。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The power-session script is missing. Rebuild the app."
-          }
-        }
-      }
-    },
-    "自动化权限" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动化权限"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automation"
-          }
-        }
-      }
-    },
-    "自动隐藏菜单栏" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动隐藏菜单栏"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hide menu bar"
-          }
-        }
-      }
-    },
-    "若权限被拒绝，请在系统设置 › 隐私与安全性中检查自动化或辅助功能。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "若权限被拒绝，请在系统设置 › 隐私与安全性中检查自动化或辅助功能。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If permission was denied, check Automation or Accessibility under System Settings > Privacy & Security."
-          }
-        }
-      }
-    },
-    "设置快捷键" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "设置快捷键"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Set shortcut"
-          }
-        }
-      }
-    },
-    "请在系统设置 › 隐私与安全性 › 辅助功能中允许 Zest，然后再次点击此工具。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请在系统设置 › 隐私与安全性 › 辅助功能中允许 Zest，然后再次点击此工具。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allow Zest under System Settings > Privacy & Security > Accessibility, then click this tool again."
-          }
-        }
-      }
-    },
-    "请按快捷键…" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请按快捷键…"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Press shortcut…"
-          }
-        }
-      }
-    },
-    "辅助功能权限" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "辅助功能权限"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Accessibility"
-          }
-        }
-      }
-    },
-    "进入屏保" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "进入屏保"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Screen saver"
-          }
-        }
-      }
-    },
-    "连接至少两台显示器后才能锁定 Dock。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "连接至少两台显示器后才能锁定 Dock。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connect at least two displays to lock Dock."
-          }
-        }
-      }
-    },
-    "退出清洁模式" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "退出清洁模式"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exit cleaning"
-          }
-        }
-      }
-    },
-    "部分工具首次使用需要系统授权。临时模式到期或退出 Zest 后自动结束。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "部分工具首次使用需要系统授权。临时模式到期或退出 Zest 后自动结束。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Some tools request permission on first use. Temporary modes end on timeout or when Zest quits."
-          }
-        }
-      }
-    },
-    "锁定 Dock" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "锁定 Dock"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lock Dock"
-          }
-        }
-      }
-    },
-    "锁屏" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "锁屏"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lock screen"
-          }
-        }
-      }
-    },
-    "键盘清洁中" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "键盘清洁中"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cleaning keyboard"
-          }
-        }
-      }
-    },
-    "阻止屏幕因闲置而关闭，计时结束或退出 Zest 后恢复。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "阻止屏幕因闲置而关闭，计时结束或退出 Zest 后恢复。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keep the display awake until timeout or until Zest quits."
-          }
-        }
-      }
-    },
-    "阻止鼠标在其他屏幕边缘唤出 Dock。需要辅助功能权限，会避开这些边缘的 4 个点；可随时关闭。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "阻止鼠标在其他屏幕边缘唤出 Dock。需要辅助功能权限，会避开这些边缘的 4 个点；可随时关闭。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prevent Dock from appearing at other display edges. Requires Accessibility. The pointer avoids 4 points at those edges; disable anytime."
-          }
-        }
-      }
-    },
-    "需要多显示器" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要多显示器"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Multiple displays"
-          }
-        }
-      }
-    },
-    "需要管理员授权，临时关闭系统睡眠；关闭、到期或 Zest 退出后由独立守护进程恢复原设置。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要管理员授权，临时关闭系统睡眠；关闭、到期或 Zest 退出后由独立守护进程恢复原设置。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temporarily disable system sleep with administrator authorization. An independent watcher restores the original setting on timeout, disable, or app exit."
-          }
-        }
-      }
-    },
-    "需要管理员授权，同时切换电池和接通电源时的低电量模式；退出 Zest 后保留。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要管理员授权，同时切换电池和接通电源时的低电量模式；退出 Zest 后保留。"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toggle Low Power Mode for battery and AC power with administrator authorization. This setting remains after Zest quits."
-          }
-        }
-      }
-    },
-    "tool.off" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已关闭"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Off"
           }
         }
       }

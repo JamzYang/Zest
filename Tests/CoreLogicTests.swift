@@ -49,6 +49,73 @@ final class FormatterTests: XCTestCase {
         XCTAssertEqual(Fmt.temperature(50, unit: .fahrenheit), "122°")
         XCTAssertEqual(Fmt.temperature(50.25, unit: .celsius, decimals: true), "50.2°")
     }
+
+    func testWattsFormatting() {
+        XCTAssertEqual(Fmt.compactWatts(18.94), "18.9W")
+        XCTAssertEqual(Fmt.compactWatts(124.6), "125W")
+        XCTAssertEqual(Fmt.compactWatts(-1), "--")
+        XCTAssertEqual(Fmt.compactWatts(.nan), "--")
+        XCTAssertEqual(Fmt.watts(0.42), "0.4 W")
+        XCTAssertEqual(Fmt.watts(105.2), "105 W")
+        XCTAssertEqual(Fmt.signedWatts(42.54), "+42.5 W")
+        XCTAssertEqual(Fmt.signedWatts(-14.23), "-14.2 W")
+        XCTAssertEqual(Fmt.signedWatts(0.01), "0.0 W")
+    }
+}
+
+final class PowerMathTests: XCTestCase {
+    func testSignedInt64HandlesTwosComplement() {
+        // -1500 mA 在 IOKit 中常以 64 位无符号补码表示。
+        let negRaw = UInt64(bitPattern: Int64(-1500))
+        XCTAssertEqual(PowerMath.signedInt64(NSNumber(value: negRaw)), -1500)
+        XCTAssertEqual(PowerMath.signedInt64(NSNumber(value: 2400)), 2400)
+    }
+
+    func testEnergyUnitConversion() {
+        XCTAssertEqual(PowerMath.energyToJoules(2_500_000_000, unit: "nJ")!, 2.5, accuracy: 1e-9)
+        XCTAssertEqual(PowerMath.energyToJoules(1_500_000, unit: "uJ")!, 1.5, accuracy: 1e-9)
+        XCTAssertEqual(PowerMath.energyToJoules(750, unit: "mJ")!, 0.75, accuracy: 1e-9)
+        XCTAssertNil(PowerMath.energyToJoules(-10, unit: "nJ"))
+        XCTAssertNil(PowerMath.energyToJoules(10, unit: "unknown"))
+    }
+
+    func testParseAndCombineBatteryAndSoCPower() {
+        let negAmp = UInt64(bitPattern: Int64(-1000))
+        let props: [String: Any] = [
+            "ExternalConnected": false,
+            "IsCharging": false,
+            "CurrentCapacity": 80,
+            "Voltage": 12200,
+            "InstantAmperage": NSNumber(value: negAmp),
+            "PowerTelemetryData": ["SystemLoad": 18500],
+        ]
+        let bat = PowerMath.parseBatteryProperties(props)
+        XCTAssertEqual(bat.systemLoadWatts!, 18.5, accuracy: 1e-6)
+        XCTAssertEqual(bat.batteryWatts!, -12.2, accuracy: 1e-6)
+        XCTAssertEqual(bat.batteryPercent, 80)
+
+        let soc = SoCPowerSnapshot(cpuWatts: 6.4, gpuWatts: 2.1, aneWatts: 0.0, dramWatts: 1.8, packageWatts: 11.2)
+        // 整机功耗优先取实时更新的 SMC PSTR。
+        let reading = PowerMath.combine(battery: bat, smcSystemPower: 19.0, soc: soc)
+        XCTAssertEqual(reading.availability, .available)
+        XCTAssertEqual(reading.systemWatts!, 19.0, accuracy: 1e-6)
+        XCTAssertEqual(reading.cpuWatts!, 6.4, accuracy: 1e-6)
+        XCTAssertEqual(reading.gpuWatts!, 2.1, accuracy: 1e-6)
+
+        // 无 SMC PSTR 时回退到 AppleSmartBattery SystemLoad。
+        let fallback = PowerMath.combine(battery: bat, smcSystemPower: nil, soc: soc)
+        XCTAssertEqual(fallback.systemWatts!, 18.5, accuracy: 1e-6)
+
+        // 无电池台式机场景直接使用 SMC PSTR。
+        let desktop = PowerMath.combine(battery: nil, smcSystemPower: 32.4, soc: soc)
+        XCTAssertEqual(desktop.systemWatts!, 32.4, accuracy: 1e-6)
+
+        // 趋势图四线量程测试（常规固定 100W，超过 100W 按 100W 进位）。
+        XCTAssertEqual(PowerMath.chartCeiling(for: []), 100)
+        XCTAssertEqual(PowerMath.chartCeiling(for: [27.3]), 100)
+        XCTAssertEqual(PowerMath.chartCeiling(for: [95.0]), 100)
+        XCTAssertEqual(PowerMath.chartCeiling(for: [120.0]), 200)
+    }
 }
 
 final class CPUMathTests: XCTestCase {
@@ -166,10 +233,16 @@ final class MenuBarContentTests: XCTestCase {
         let snapshot = Snapshot(cpu: nil, memory: nil, network: nil, disk: nil,
                                 sensors: SensorReading(cpuTemperature: nil, cpuTemperatureMax: nil, gpuTemperature: nil,
                                                        temperatureStatus: .unavailable, fans: [], fanStatus: .noSensor),
+                                power: PowerReading(systemWatts: nil, cpuWatts: nil, gpuWatts: nil, aneWatts: nil,
+                                                    dramWatts: nil, packageWatts: nil, inputWatts: nil, inputVoltage: nil,
+                                                    inputCurrent: nil, batteryWatts: nil, adapterWatts: nil,
+                                                    isExternalConnected: false, isCharging: false, batteryPercent: nil,
+                                                    availability: .unavailable),
                                 selfUsage: nil, thermalState: .nominal)
-        let segs = MenuBarContent.segments(for: [.temperature, .fan, .cpu], snapshot: snapshot, unit: .celsius)
+        let segs = MenuBarContent.segments(for: [.temperature, .fan, .power, .cpu], snapshot: snapshot, unit: .celsius)
         XCTAssertEqual(segs, [.metric(item: .temperature, value: "N/A", label: "TEMP"),
                               .metric(item: .fan, value: "N/A", label: "RPM"),
+                              .metric(item: .power, value: "N/A", label: "PWR"),
                               .metric(item: .cpu, value: "--", label: "CPU")])
     }
 
